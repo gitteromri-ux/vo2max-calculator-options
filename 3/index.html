@@ -50,7 +50,7 @@ input[type="text"]::placeholder{font-weight:400}
 input[type="text"]:focus{outline:0}
 .unit{position:absolute;right:18px;top:0;height:64px;display:flex;align-items:center;font-size:17px;font-weight:500;color:var(--muted);pointer-events:none}
 .seg{display:flex;gap:5px;padding:5px;border-radius:16px}
-.seg label{flex:1 1 0;position:relative;margin:0}
+.seg label{flex:1 1 0;position:relative;margin:0;min-width:44px}
 .seg input{position:absolute;opacity:0;width:1px;height:1px}
 .seg span{display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 10px;cursor:pointer;font-size:19px;font-weight:600;border-radius:12px;user-select:none;-webkit-user-select:none;touch-action:manipulation;transition:background .25s,color .2s,box-shadow .3s,transform .3s var(--spring)}
 .seg span:active{transform:scale(.97)}
@@ -171,7 +171,8 @@ input[aria-invalid="true"]{border-color:var(--err);background:#FFF4F2}
 .res-cat{color:var(--kt,#2A5288);margin-top:22px}
 .strip{position:relative;display:grid;grid-template-columns:1fr;gap:6px;margin:22px 0 0;padding-left:34px}
 .strip div{position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-height:56px;padding:14px 18px;border-radius:14px;font-size:17px;color:var(--soft);background:#F2F7FF;border:1px solid rgba(61,99,148,.12);font-variant-numeric:tabular-nums;transition:transform .5s var(--spring),box-shadow .4s}
-.strip div strong{font-size:17px;color:var(--text)}
+.strip div strong{font-size:17px;color:var(--text);white-space:nowrap}.strip div{text-align:right}
+@media (max-width:380px){.strip{padding-left:28px}.strip div{padding:14px 12px;gap:8px}}
 .strip div::before{content:"";position:absolute;left:-34px;top:-3px;bottom:-3px;width:14px;background:var(--c)}
 .strip div:nth-child(1){--c:#173F8F}.strip div:nth-child(2){--c:#3D7BDB}.strip div:nth-child(3){--c:#6FA0E6}.strip div:nth-child(4){--c:#9DB9E2}.strip div:nth-child(5){--c:#C7D3E6}
 .strip div:nth-child(1)::before{border-radius:7px 7px 0 0;top:0}.strip div:nth-child(5)::before{border-radius:0 0 7px 7px;bottom:0}

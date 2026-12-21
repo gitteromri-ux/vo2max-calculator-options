@@ -316,6 +316,11 @@ details{box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgba(10,26,64,.04),0 14px 30px -
 .working .res-label{color:#fff}
 @media (prefers-reduced-motion:reduce){.card{transform:none;transition:none}}
 footer *,footer{font-family:'Inter',-apple-system,sans-serif!important;font-style:normal!important}
+
+/* legibility floor: no supporting text under 16px on phones or 17px on larger screens */
+#tables th,#tables td,.cite,footer div:not(.mark),.hint,.privacy span,.gauge-center span{font-size:16px!important;line-height:1.5}
+.kicker{font-size:17px!important}
+@media (min-width:560px){#tables th,#tables td,.cite,footer div:not(.mark),.hint,.privacy span,.gauge-center span{font-size:17px!important}}
 </style>
 </head>
 <body>

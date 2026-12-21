@@ -446,6 +446,12 @@
     .pulse path{ stroke-dashoffset:0; }
   }
   @media print{ body::before,.bignum,.pulse{ display:none; } }
+
+/* legibility floor: no supporting text under 16px on phones or 17px on larger screens */
+#tables th,#tables td,.cite,footer div:not(.mark),.hint,.privacy span,.gauge-center span{font-size:16px!important;line-height:1.5}
+.kicker{font-size:17px!important}
+@media (min-width:560px){#tables th,#tables td,.cite,footer div:not(.mark),.hint,.privacy span,.gauge-center span{font-size:17px!important}}
+@media (min-width:900px){#out-strip>div{font-size:16px!important}#out-strip>div strong{font-size:17px!important}}
 </style>
 </head>
 <body>

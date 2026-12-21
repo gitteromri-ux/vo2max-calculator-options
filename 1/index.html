@@ -19,6 +19,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
 <title>VO₂max calculator · Session 2 · eTeacher Longevity</title>
 <style>
 @font-face {
@@ -370,8 +371,8 @@
   .dial .band{ fill:none; stroke-width:22; stroke-linecap:butt; opacity:0; transition:opacity .5s, stroke-width .45s var(--spring); }
   .dial.live .band{ opacity:.5; }
   .dial.live .band.on{ opacity:1; stroke-width:30; }
-  @media (max-width:559px){ .dial .tick{ font-size:20px !important; } }
-  .dial .tick{ font:500 15px 'DM Sans',sans-serif; fill:var(--muted); text-anchor:middle; font-variant-numeric:tabular-nums; opacity:0; transition:opacity .5s .2s; }
+  @media (max-width:559px){ .dial .tick{ font-size:23px !important; } }
+  .dial .tick{ font:500 17px 'DM Sans',sans-serif; fill:var(--muted); text-anchor:middle; font-variant-numeric:tabular-nums; opacity:0; transition:opacity .5s .2s; }
   .dial.live .tick{ opacity:1; }
   .dial .endl{ font:500 15px 'DM Sans',sans-serif; fill:var(--muted); }
   .dial .knob{ transform-box:view-box; transform-origin:200px 200px; transform:rotate(0deg); transition:transform 1.25s var(--spring), opacity .3s; opacity:0; }
@@ -384,7 +385,7 @@
   #result-body{ margin-top:-112px; position:relative; }
   @media (max-width:420px){ #result-body{ margin-top:-98px; } }
   .res-value{ flex-direction:column; align-items:center; gap:0; margin:0; }
-  .res-value b{ font-size:clamp(70px,19vw,104px); letter-spacing:-.035em; font-variant-numeric:tabular-nums; line-height:.95;
+  .res-value b{ font-size:clamp(58px,15.5vw,104px); letter-spacing:-.035em; font-variant-numeric:tabular-nums; line-height:.95;
     background:linear-gradient(180deg,#2a2622 0%, #1b1917 55%, #4a3028 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
   .res-value .u{ font-size:17px; margin-top:6px; }
   #result-body > .res-label{ display:none; }

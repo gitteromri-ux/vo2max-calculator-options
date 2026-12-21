@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>VO2max calculator: three designs to choose from</title>
+<style>
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400 900;font-display:swap;src:url(assets/playfair-display-normal-latin.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 900;font-display:swap;src:url(assets/playfair-display-italic-latin.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/inter-normal-latin.woff2) format('woff2')}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;font-size:18px;line-height:1.55;color:#EAF2FF;background:linear-gradient(180deg,#0A1A40 0%,#06122b 45%,#050D24 100%);min-height:100vh;position:relative;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.sky{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.sky i{position:absolute;border-radius:50%;filter:blur(90px)}
+.sky i:nth-child(1){width:560px;height:560px;right:-160px;top:-120px;background:rgba(61,125,222,.45)}
+.sky i:nth-child(2){width:460px;height:460px;left:-200px;top:520px;background:rgba(124,192,255,.16)}
+.wrap{position:relative;max-width:1180px;margin:0 auto;padding:36px 24px 72px}
+.logo{height:64px;width:auto;display:block}
+h1{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(38px,6.4vw,76px);line-height:1.04;letter-spacing:-.02em;margin:44px 0 18px;max-width:15ch}
+h1 em{font-style:italic;color:#9FD6FF;text-shadow:0 0 34px rgba(124,192,255,.55)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:#C6D6EE;max-width:56ch;margin:0 0 14px}
+.proof{display:grid;gap:10px;margin:26px 0 52px;padding:0;list-style:none;max-width:62ch}
+.proof li{position:relative;padding-left:30px;color:#C6D6EE;font-size:17px}
+.proof li::before{content:"";position:absolute;left:0;top:.5em;width:16px;height:9px;border-left:2px solid #9FD6FF;border-bottom:2px solid #9FD6FF;transform:rotate(-45deg) translateY(-4px);filter:drop-shadow(0 0 6px rgba(124,192,255,.9))}
+.opt{position:relative;display:grid;gap:28px;align-items:center;margin:0 0 34px;padding:28px;border-radius:28px;border:1px solid rgba(159,214,255,.22);
+ background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025));box-shadow:0 30px 80px -30px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.12)}
+.opt::before{content:"";position:absolute;left:8%;right:8%;top:-1px;height:1px;background:linear-gradient(90deg,transparent,#9FD6FF,transparent);box-shadow:0 0 14px 1px rgba(124,192,255,.8)}
+@media (min-width:900px){.opt{grid-template-columns:minmax(0,5fr) minmax(0,7fr);padding:40px;gap:44px}}
+.num{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(96px,12vw,150px);line-height:1;color:transparent;-webkit-text-stroke:1.5px #9FD6FF;filter:drop-shadow(0 0 18px rgba(124,192,255,.55));display:block;margin:0 0 10px}
+h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(28px,3.2vw,40px);line-height:1.12;margin:0 0 12px}
+.opt p{margin:0 0 24px;color:#C6D6EE;font-size:18px;max-width:38ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 30px;border-radius:16px;font:700 18px 'Inter',sans-serif;color:#06122b;text-decoration:none;
+ background:linear-gradient(180deg,#D6F1FF,#7CC0FF);box-shadow:0 14px 34px -10px rgba(124,192,255,.75),inset 0 1px 0 rgba(255,255,255,.9);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 20px 44px -10px rgba(124,192,255,.95),inset 0 1px 0 rgba(255,255,255,.9)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn svg{width:20px;height:20px}
+.view{position:relative;display:block;padding:0 0 26px;text-decoration:none}
+.desk{display:block;width:88%;aspect-ratio:14/10;border-radius:14px;overflow:hidden;border:1px solid rgba(159,214,255,.3);box-shadow:0 30px 60px -20px rgba(0,0,0,.85);background:#06122b}
+.desk img{width:100%;display:block}
+.ph{position:absolute;right:0;bottom:0;width:27%;aspect-ratio:1/2;border-radius:22px;overflow:hidden;border:5px solid #0b1f45;outline:1px solid rgba(159,214,255,.45);box-shadow:0 26px 50px -12px rgba(0,0,0,.9),0 0 30px -6px rgba(124,192,255,.5);background:#06122b}
+.ph img{width:100%;display:block}
+footer{margin-top:48px;padding-top:22px;border-top:1px solid rgba(159,214,255,.18);color:#9FB4D6;font-size:16px}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style></head><body>
+<div class="sky" aria-hidden="true"><i></i><i></i></div>
+<div class="wrap">
+<img class="logo" src="assets/logo.png" alt="Longevity Life Academy by eTeacher Group">
+<h1>Three designs for the VO<sub style="font-size:.5em;vertical-align:baseline">2</sub>max calculator. <em>Pick one.</em></h1>
+<p class="lead">Each one is the full working calculator from Session 2. Open it, type your numbers, and tell us 1, 2 or 3.</p>
+<ul class="proof">
+<li>All three run the same calculation code as the original file, unchanged.</li>
+<li>All three work on a phone and on a computer.</li>
+<li>Nothing typed is saved or sent anywhere.</li>
+</ul>
+
+<section class="opt"><div>
+<span class="num" aria-hidden="true">1</span>
+<h2>Design 1 keeps the original look.</h2>
+<p>The same cream and terracotta colours as the file you saw, with larger type and cleaner spacing.</p>
+<a class="btn" href="./1/">Open design 1 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+</div><a class="view" href="./1/" aria-label="Open design 1"><span class="desk"><img src="img/1-desktop.jpg" alt="Design 1 on a computer" loading="lazy"></span><span class="ph"><img src="img/1-phone.jpg" alt="Design 1 on a phone" loading="lazy"></span></a></section>
+
+<section class="opt"><div>
+<span class="num" aria-hidden="true">2</span>
+<h2>Design 2 is Longevity Life Academy at night.</h2>
+<p>Deep navy, light blue glow and a round dial that shows where the result falls.</p>
+<a class="btn" href="./2/">Open design 2 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+</div><a class="view" href="./2/" aria-label="Open design 2"><span class="desk"><img src="img/2-desktop.jpg" alt="Design 2 on a computer" loading="lazy"></span><span class="ph"><img src="img/2-phone.jpg" alt="Design 2 on a phone" loading="lazy"></span></a></section>
+
+<section class="opt"><div>
+<span class="num" aria-hidden="true">3</span>
+<h2>Design 3 is Longevity Life Academy in daylight.</h2>
+<p>White and ice blue, numbered steps and a ladder that marks your category.</p>
+<a class="btn" href="./3/">Open design 3 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+</div><a class="view" href="./3/" aria-label="Open design 3"><span class="desk"><img src="img/3-desktop.jpg" alt="Design 3 on a computer" loading="lazy"></span><span class="ph"><img src="img/3-phone.jpg" alt="Design 3 on a phone" loading="lazy"></span></a></section>
+
+<footer>Review page for choosing a design. It is not linked from the Longevity Life Academy site.</footer>
+</div></body></html>
